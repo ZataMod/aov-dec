@@ -12,7 +12,12 @@ Một công cụ Python nhỏ gọn hỗ trợ nén, giải nén dữ liệu b�
 
 ---
 
-## 🛠️ Hướng dẫn Sử dụng
+## 🛠️ Hướng dẫn Sử dụng.
+**Chạy nhanh**
+
+Tải .apk từ Release [Download](https://github.com/ZataMod/aov-dec/releases/tag/v0.1.0)
+
+**Chạy từ terminal**
 
 Để xem hướng dẫn nhanh trong terminal, bạn có thể gọi hàm `help()` có sẵn trong công cụ.
 
