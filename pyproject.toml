@@ -15,3 +15,7 @@ authors = [
 
 [tool.setuptools]
 packages = ["aov_dec"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+aov_dec = ["dict"]
